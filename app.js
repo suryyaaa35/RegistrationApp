@@ -10,9 +10,9 @@ const app = express();
 
 // Database connection
 const db = mysql.createConnection({
-    host: 'localhost',
+    host: '127.0.0.1',
     user: 'root',
-    password: '',
+    password: 'RP@123456',
     database: 'C237_regapp'
 });
 
